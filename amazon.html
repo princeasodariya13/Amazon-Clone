@@ -1,0 +1,2704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body {
+            background: linear-gradient(180deg, rgb(255, 72, 0), whitesmoke);
+            /* background-attachment: fixed; */
+        }
+
+        .container {
+            /* box-sizing: border-box; */
+            /* overflow-y: hidden; */
+            /* margin: -8px; */
+        }
+
+
+
+
+
+
+        /* first nav bar */
+        .nav {
+            height: 60px;
+            width: auto;
+            background-color: #151b25;
+            /* background-color: #637ba5; */
+            margin: -9px;
+            display: flex;
+            cursor: pointer;
+        }
+
+        .nav .amazon_logo {
+            background-image: url("amazon-logo.webp");
+            height: 50px;
+            width: 100px;
+            /* background-size: cover; */
+            background-position: -38px;
+            background-size: 185px;
+        }
+
+        .location_logo {
+            background-image: url("download.png");
+            height: 20px;
+            width: 20px;
+            background-size: cover;
+            /* align-self: calc(200px); */
+            align-self: center;
+            margin-left: 10px;
+        }
+
+        .nav_location_content h1 {
+            margin: 0px;
+            font-size: 18px;
+        }
+
+        .nav_location_content p {
+            margin: 0px;
+            font-size: 14px;
+            color: gray;
+        }
+
+        .nav_location_content {
+            color: white;
+            align-content: center;
+        }
+
+        .nav_location_content h1:hover {
+            font-size: 18.2px;
+            transition: 0.4s;
+            color: rgb(162, 162, 162);
+        }
+
+        .search_box {
+            display: flex;
+            margin-left: 20px;
+            height: 40px;
+            align-self: center;
+        }
+
+        .left_contain_search select {
+            background-color: rgb(197, 195, 195);
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 5px 0px 0px 5px;
+            width: 60px;
+            /* margin: 0px; */
+        }
+
+        .left_contain_search select:hover {
+            color: rgb(8, 8, 8);
+            background-color: white;
+        }
+
+        .search_items {
+            color: grey;
+            border: none;
+            /* height: auto; */
+            padding: 10px;
+            width: 400px;
+
+        }
+
+        .search_logo {
+            background-color: rgb(249, 194, 91);
+            padding: 10px;
+            border-radius: 0px 5px 5px 0px;
+        }
+
+        .Language {
+            color: white;
+            font-size: large;
+            margin-left: 10px;
+            align-self: center;
+            font-family: arial, sans-serif;
+        }
+
+        .Language:hover {
+            font-size: 18.5px;
+            transition: 0.4s;
+            color: rgb(162, 162, 162);
+        }
+
+        .mail_box {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            align-self: center;
+            padding-left: 20px;
+        }
+
+        .mail_box:hover {
+            font-size: 12.2px;
+            transition: 0.4s;
+            color: rgb(162, 162, 162);
+        }
+
+        .return_order_box {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            align-self: center;
+            padding-left: 20px;
+        }
+
+        .return_order_box:hover {
+            font-size: 12.2px;
+            transition: 0.4s;
+            color: rgb(162, 162, 162);
+        }
+
+        .shopping_icon {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            align-self: center;
+            padding-left: 20px;
+        }
+
+        .shopping_icon:hover {
+            font-size: 15.2px;
+            transition: 0.4s;
+            color: rgb(162, 162, 162);
+        }
+
+        /* --end first nav bar-- */
+
+
+
+
+
+
+        /* second nav bar */
+        .second_nav_container {
+            /* margin-top: 9px; */
+            background-color: rgb(40, 46, 63);
+            height: 40px;
+            margin: 9px -9px 0px -9px;
+
+        }
+
+        .nav2 {
+            display: flex;
+            align-items: center;
+            margin-left: 15px;
+            cursor: pointer;
+        }
+
+        p {
+            color: whitesmoke;
+            margin: 0px 10px;
+            height: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+        }
+
+        .nav2 p:hover {
+            transition: 0.4s;
+            height: 10px;
+            /* width: 180px; */
+            /* object-fit: cover; */
+        }
+
+        .end_content {
+            color: white;
+            margin-left: 400px;
+        }
+
+        .end_content:hover {
+            transition: 0.4s;
+            color: orange;
+        }
+
+        /* --end second nav bar-- */
+
+
+
+
+
+
+        /* amazon great indian festival image */
+        .amazon_festival_image {
+            /* background: url("image.jpg"); */
+            background: url("amazon-great-indian-festival-image.jpg");
+            /* z-index: 1; */
+            height: 400px;
+            width: auto;
+            background-size: 100%;
+            background-repeat: no-repeat;
+            margin: 0px -9px 0px -9px;
+        }
+
+
+
+
+
+
+
+
+
+
+        /* first product content */
+        .product_card_container {
+            /* height: 1000px; */
+            /* width: 1000px; */
+            /* border: 1px solid black; */
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 10px;
+            /* background-color: rgb(149, 255, 255); */
+
+        }
+
+        .section {
+            padding: 10px;
+            /* background-color: rgb(231, 224, 202); */
+            background-color: white;
+            height: 420px;
+            width: 280px;
+            border-radius: 15px;
+        }
+
+        .section_heading {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px 0px 0px 10px;
+        }
+
+        .sub_4_details {
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-template-rows: auto auto;
+            flex-wrap: wrap;
+            margin: 10px;
+            cursor: pointer;
+            /* flex-direction: row; */
+
+        }
+
+        /* .sub_3_product_details {
+            height: 70px;
+            width: 50px;
+            height: 100%;
+            flex-wrap: wrap;
+        } */
+
+        .product_image img {
+            height: 90px;
+            /* width: 70px; */
+            margin: 10px;
+        }
+
+        .product_image img:hover {
+            transition: 1s;
+            height: 100px;
+            /* width: 180px; */
+            /* object-fit: cover; */
+        }
+
+        .product_discount p {
+            height: 20px;
+            width: 50px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            font-size: 13px;
+            margin: 0px;
+            margin-left: 10px;
+        }
+
+        .product_timeline p {
+            margin: 10px 0px 0px 10px;
+            font-size: 11px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: red;
+        }
+
+        .in-details_product {
+            color: blue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            justify-self: flex-start;
+            align-content: flex-end;
+            margin: 20px 0px 0px 10px;
+            text-decoration: underline;
+        }
+
+        .in-details_product:hover {
+            color: red;
+            cursor: pointer;
+            transition-duration: 1s;
+            font-size: 14px;
+        }
+
+        /* --first end-- */
+
+
+
+
+        /* second product content */
+        .second_content_product_card_container {
+            /* height: 1000px; */
+            /* width: 1000px; */
+            /* border: 1px solid black; */
+            /* display: grid; */
+            /* grid-template-columns: auto; */
+            /* grid-template-rows: auto; */
+            /* gap: 10px; */
+            /* background-color: rgb(212, 212, 212); */
+            overflow: hidden;
+        }
+
+        .second_content_section {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: rgba(255, 255, 255, 0.438);
+            height: 430px;
+            width: 1230px;
+            border-radius: 20px;
+        }
+
+        .sub_8_product_details {
+            /* height: 230px; */
+            /* width: 190px; */
+            padding: 20px;
+        }
+
+        .second_content_section_heading {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px 0px 0px 10px;
+            font-size: 20px;
+        }
+
+        .second_content_sub_4_details {
+            display: flex;
+            /* grid-template-columns: auto auto; */
+            /* grid-template-rows: auto auto; */
+            /* flex-wrap: wrap; */
+            /* margin: 10px; */
+            /* flex-direction: row; */
+
+        }
+
+        .secont_content_product_image {
+            background-color: rgba(255, 255, 255, 0.38);
+            padding: 20px;
+            margin: 10px;
+            cursor: pointer;
+            /* object-fit: contain; */
+        }
+
+        .secont_content_product_image img {
+            height: 200px;
+            width: 150px;
+            /* margin: 20px; */
+            transition: 1s;
+        }
+
+        .secont_content_product_image img:hover {
+            height: 230px;
+            width: 180px;
+            /* object-fit: cover; */
+        }
+
+        .second_content_product_discount {
+            height: 20px;
+            width: 70px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            font-size: 13px;
+            margin: 0px;
+            margin-left: 10px;
+            /* display: flex; */
+        }
+
+        .second-content_product_timeline p {
+            margin: 10px 0px 0px 10px;
+            font-size: 11px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(255, 0, 0);
+            /* height: 30px; */
+            /* width: 80px; */
+            /* display: flex; */
+        }
+
+        .price_of_product {
+            margin-left: 10px;
+        }
+
+        .price_of_product strike {
+            color: gray;
+            font-size: 12px;
+        }
+
+        .product_name p {
+            margin: 5px 0px 0px 10px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            color: black;
+            cursor: pointer;
+        }
+
+        /* --second end-- */
+
+
+
+
+
+        /* third product content */
+        .third_content_product_card_container {
+            height: 280px;
+            /* margin: 10px; */
+            border-radius: 20px;
+            background-color: whitesmoke;
+            padding-top: 8px;
+            margin-top: 20px;
+        }
+
+        .third_content_section_heading {
+            /* margin: 20px 0px 0px 20px; */
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            margin: 20px;
+        }
+
+        .third_content_section {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            height: 180px;
+            margin: 20px 0px;
+        }
+
+        .third_content_product_image {
+            height: 180px;
+            /* width: auto; */
+            display: flex;
+
+        }
+
+        .third_content_product_image img {
+            margin: 0px 17px;
+        }
+
+        .third_content_product_image img:hover {
+            cursor: pointer;
+            height: 180.8px;
+            transition: 2s;
+        }
+
+        /* --third end-- */
+
+
+
+
+
+        /* fourth product content */
+        .fourth_content_product_card_container {
+            /* height: 1000px; */
+            /* width: 1000px; */
+            /* border: 1px solid black; */
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            margin-top: 20px;
+            gap: 10px;
+            /* background-color: rgb(149, 255, 255); */
+
+        }
+
+        .fourth_content_section {
+            padding: 10px;
+            /* background-color: rgb(231, 224, 202); */
+            background-color: white;
+            height: 420px;
+            width: 280px;
+            border-radius: 15px;
+        }
+
+        .fourth_content_section_heading {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px 0px 0px 10px;
+            font-size: 20px;
+        }
+
+        .fourth_content_sub_4_details {
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-template-rows: auto auto;
+            flex-wrap: wrap;
+            margin: 10px;
+            cursor: pointer;
+            /* flex-direction: row; */
+
+        }
+
+        /* .fourth_content_sub_3_product_details {
+            height: 70px;
+            width: 50px;
+            height: 100%;
+            flex-wrap: wrap;
+        } */
+
+        .fourth_content_product_image img {
+            height: 90px;
+            /* width: 70px; */
+            margin: 10px;
+        }
+
+        .fourth_content_product_image img:hover {
+            transition: 1s;
+            height: 100px;
+            /* width: 180px; */
+            /* object-fit: cover; */
+        }
+
+        .fourth_content_product_timeline p {
+            margin: 10px 0px 0px 10px;
+            font-size: 11px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(0, 0, 0);
+        }
+
+        .fourth_content_in-details_product {
+            color: rgb(73, 73, 255);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            justify-self: flex-start;
+            align-content: flex-end;
+            margin: 30px 0px 0px 10px;
+            /* text-decoration: underline; */
+        }
+
+        .fourth_content_in-details_product:hover {
+            color: red;
+            cursor: pointer;
+            transition-duration: 0.5s;
+            font-size: 16px;
+        }
+
+        /* --fourth end-- */
+
+
+
+
+
+        /* fifth product content */
+        .fifth_content_product_card_container {
+            height: 240px;
+            /* border: 1px solid black; */
+            background-color: white;
+            border-radius: 20px;
+            /* box-sizing: content-box; */
+        }
+
+        .fifth_content_section_heading {
+            height: 50px;
+            /* background-color: antiquewhite; */
+            margin: 10px 10px 0px 10px;
+
+        }
+
+        .fifth_content_section_heading p {
+            margin: 0px;
+            padding: 15px;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+        }
+
+        .fifth_content_section {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            grid-template-rows: auto;
+            justify-content: space-around;
+
+            /* z-index: 0; */
+        }
+
+        .fifth_content_bg_circle {
+            height: 150px;
+            width: 150px;
+            margin: 10px;
+            border-radius: 50%;
+            background-color: rgba(67, 67, 209, 0.932);
+            z-index: 0;
+            position: relative;
+        }
+
+        .fifth_content_section :hover {
+            transform: scale(1.05);
+            transition: 1s;
+            cursor: pointer;
+        }
+
+        .fifth_content_bg_circle img {
+            height: 90px;
+            width: auto;
+            margin: 25px 0px 0px 40px;
+        }
+
+        .fifth_content_product_name_footer {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            grid-template-rows: auto;
+            justify-content: space-around;
+            height: 50px;
+            width: 97%;
+            background-color: white;
+            margin: -40px 10px 10px 10px;
+            z-index: 1;
+            position: absolute;
+        }
+
+        .fifth_content_product_name_footer p {
+            margin: 0px;
+            padding: 10px;
+            display: flex;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .fifth_content_product_name_footer :hover {
+            transition: 1s;
+            color: grey;
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+
+        /* --fifth end-- */
+
+
+
+
+        /* sixth product content */
+        .sixth_content_product_card_container {
+            margin-top: 20px;
+            height: 340px;
+            background-color: white;
+            border-radius: 20px;
+        }
+
+        .sixth_content_image img {
+            height: 300px;
+            width: 97%;
+            margin: 20px;
+            border-radius: 20px;
+        }
+
+        /* --sixth end-- */
+
+
+
+        /* seventh product content */
+        .seventh_content_product_card_container {
+            height: 250px;
+            margin-top: 10px;
+            border-radius: 20px;
+            background-color: white;
+
+        }
+
+        .seventh_content_section_heading {
+            margin: 15px 0px 0px 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-top: 15px;
+        }
+
+        .seventh_content_section {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            height: 180px;
+            margin: 20px 0px;
+            overflow: hidden;
+        }
+
+        .seventh_content_product_image {
+            height: 138px;
+            width: auto;
+            display: flex;
+            margin: 0px;
+        }
+
+        .seventh_content_product_image img {
+            margin: 0px 17px;
+        }
+
+        /* --seventh end-- */
+
+
+
+
+        /* eight product content */
+        .eight_content_product_card_container {
+            height: 250px;
+            border-radius: 20px;
+            background-color: white;
+            margin-top: 10px;
+        }
+
+        .eight_content_section_heading {
+            margin: 15px 0px 0px 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-top: 15px;
+        }
+
+        .eight_content_section {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            height: 180px;
+            margin: 20px 0px;
+            overflow: hidden;
+        }
+
+        .eight_content_product_image {
+            height: 145px;
+            width: auto;
+            display: flex;
+            margin: 0px;
+        }
+
+        .eight_content_product_image img {
+            margin: 0px 17px;
+        }
+
+        .eight_content_product_image img:hover {
+            transform: scale(1.08);
+            transition: 1s;
+        }
+
+        /* --eight end-- */
+
+
+
+
+        /* nine product content */
+        .nine_content_product_card_container {
+            height: 250px;
+            width: auto;
+            border-radius: 10px;
+            background-color: white;
+            margin: 10px 100px 0px 100px;
+            cursor: pointer;
+        }
+
+        .nine_content_sub_details {
+            display: flex;
+            padding: 20px 0px 0px 20px;
+
+        }
+
+        .nine_content_right_logo img {
+            height: 200px;
+            width: auto;
+
+        }
+
+        .nine_content_middle_image img {
+            height: 200px;
+            width: auto;
+            margin: 0px 50px 0px 20px;
+        }
+
+        .nine_content_left_part {
+            margin-top: 35px;
+
+        }
+
+        .nine_product_name {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .nine_content_left_part span {
+            font-size: 20px;
+
+        }
+
+        .checked {
+            color: aqua;
+        }
+
+        span a {
+            color: gray;
+            font-size: 15px;
+            padding-left: 10px;
+        }
+
+        .nine_product_discount_tag {
+            height: 20px;
+            width: 65px;
+            background-color: red;
+            margin-top: 8px;
+            border-radius: 2px;
+            align-content: center;
+        }
+
+        .nine_product_discount_tag p {
+            color: white;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            margin: 0px;
+        }
+
+        .nine_content_connect_tag_text {
+            display: flex;
+        }
+
+        .nine_content_connect_tag_text h3 {
+            margin: 10px 0px 0px 10px;
+            font-size: 14px;
+            color: red;
+        }
+
+        .nine_content_price_product {
+            display: flex;
+            margin: 0px;
+        }
+
+        .nine_content_price_product h3 {
+            margin: 10px 2px 0px 0px;
+            font-size: 12px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .nine_content_price_product h1 {
+            margin: 10px 0px 0px 0px;
+            font-size: 25px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .nine_content_price_product strike {
+            margin: 18px 10px 0px 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+        }
+
+        .nine_content_price_product img {
+            margin-top: 15px;
+            height: 18px;
+            width: auto;
+        }
+
+        .nine_content_shopping_button {
+            height: 29px;
+            width: 90px;
+            background-color: orange;
+            border-radius: 20px;
+            margin-top: 10px;
+            align-content: center;
+            justify-items: center;
+        }
+
+        .nine_content_shopping_button p {
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+        }
+
+        .nine_content_shopping_button:hover {
+            background-color: rgb(255, 128, 0);
+            transition: 0.1s;
+        }
+
+        /* --nine end-- */
+
+
+
+
+
+        /* tenth product content */
+        .tenth_content_product_card_container {
+            height: 370px;
+            background-color: white;
+            margin: 10px 0px 0px 0px;
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        .tenth_product_content_heading p {
+            margin: 10px 0px 0px 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: black;
+            text-decoration: underline;
+        }
+
+        .tenth_content_product_card_container iframe {
+            padding: 20px 0px 0px 320px;
+
+        }
+
+        /* --tenth end-- */
+
+
+
+
+        /* eleventh product content */
+        .eleventh_content_product_card_container {
+            height: 250px;
+            margin-top: 10px;
+            border-radius: 20px;
+            background-color: white;
+        }
+
+        .eleventh_content_section_heading {
+            margin: 15px 0px 0px 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            display: flex;
+            padding: 10px;
+        }
+
+        .eleventh_content_section_heading p {
+            margin: 6px 10px;
+            color: rgb(76, 76, 255);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+        }
+
+        .eleventh_content_section_heading p:hover {
+            color: rgb(32, 12, 134);
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .eleventh_content_section {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            height: 180px;
+            margin: 20px 0px;
+            overflow: hidden;
+        }
+
+        .eleventh_content_product_image {
+            height: 140px;
+            width: auto;
+            display: flex;
+            margin: 0px;
+        }
+
+        .eleventh_content_product_image img {
+            margin: 0px 17px;
+        }
+
+        .eleventh_content_product_image img:hover {
+            transform: scale(1.02);
+            transition: 1s;
+            cursor: pointer;
+        }
+
+        /* --eleventh end-- */
+
+
+
+        /* footer first nav bar */
+        .ftr_first_nav_container {
+            margin: 20px -9px 0px -9px;
+            height: 60px;
+            background-color: rgba(22, 32, 62, 0.801);
+            align-content: center;
+        }
+
+        .ftr_first_nav_container p {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            cursor: pointer;
+            justify-self: center;
+            margin: 0px;
+        }
+
+        .ftr_first_nav_container:hover {
+            background-color: rgba(22, 32, 62, 0.627);
+        }
+
+        /* --end first footer nav bar-- */
+
+
+
+
+        /* footer secpnd nav bar */
+        .ftr_second_nav_container {
+            height: 400px;
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto;
+            background-color: #232f3e;
+            padding: 0px 30px 0px 30px;
+            margin: 0px -9px 0px -9px;
+        }
+
+        .ftr_second_nav_section {
+            margin: 20px 40px 10px 50px;
+        }
+
+        .ftr_second_nav_section h1 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: white;
+        }
+
+        .ftr_second_nav_section p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.548);
+            margin: 10px 0px 10px 0px;
+        }
+
+        .ftr_second_nav_section p:hover {
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        /* end second footer nav bar */
+
+
+
+
+
+        /* third footer nav bar */
+        .ftr_third_nav_container {
+            height: 150px;
+            background-color: #232f3e;
+            margin: 0px -9px 0px -9px;
+            border-top: 1px solid rgba(255, 255, 255, 0.247);
+        }
+
+        .ftr_third_nav_sub_details {
+            display: flex;
+        }
+
+        .ftr_third_nav_sub_details img {
+            height: 50px;
+            width: auto;
+            /* justify-self: center; */
+            margin: 40px 20px 0px 400px;
+        }
+
+        .ftr_third_nav_language {
+            justify-items: center;
+            align-self: center;
+            height: 30px;
+            width: 140px;
+            border: 1px solid rgba(255, 255, 255, 0.318);
+            border-radius: 2px;
+            margin: 40px 10px 0px 20px;
+        }
+
+        .ftr_third_nav_language p {
+            color: rgba(255, 255, 255, 0.729);
+            font-size: 14px;
+            margin-top: 5px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .ftr_third_nav_language:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .ftr_third_nav_country {
+            justify-items: center;
+            align-self: center;
+            height: 30px;
+            width: 100px;
+            border: 1px solid rgba(255, 255, 255, 0.318);
+            border-radius: 2px;
+            margin: 40px 20px 0px 0px;
+        }
+
+        .ftr_third_nav_country p {
+            color: rgba(255, 255, 255, 0.866);
+            font-size: 14px;
+            margin-top: 5px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .ftr_third_nav_country:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        /* end third footer nav bar */
+
+
+
+
+
+        /* fourth footer nav bar */
+        .ftr_fourth_nav_container {
+            height: 250px;
+            background-color: #131A22;
+            margin: 0px -9px 0px -9px;
+        }
+
+        .ftr_fourth_nav_sub_details_first {
+            display: flex;
+            margin: 0px 0px 30px 20px;
+        }
+
+        .sub_detail_part_1 {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 10px 50px 0px 20px;
+            justify-items: center;
+        }
+
+        .sub_detail_part_1 h3 {
+            color: white;
+            height: 10px;
+            width: auto;
+            font-size: 13px;
+        }
+
+        .sub_detail_part_1 p {
+            color: rgba(255, 255, 255, 0.651);
+            height: 10px;
+            width: 40px;
+            font-size: 10px;
+        }
+
+
+
+        .ftr_fourth_nav_sub_details_second {
+            display: flex;
+            margin: 0px 0px 0px 20px;
+        }
+
+        .sub_detail_part_2 {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 10px 50px 0px 20px;
+            justify-items: center;
+        }
+
+        .sub_detail_part_2 h3 {
+            color: white;
+            height: 10px;
+            width: auto;
+            font-size: 13px;
+        }
+
+        .sub_detail_part_2 p {
+            color: rgba(255, 255, 255, 0.651);
+            height: 10px;
+            width: 60px;
+            font-size: 10px;
+        }
+
+        /* End fourth footer nav bar */
+
+
+
+
+        /* fifth footer nav bar */
+        .ftr_fifth_nav_container {
+            height: 100px;
+            background-color: #131A22;
+            margin: 0px -9px 0px -9px;
+
+        }
+
+        .fifth_nav_sub_detail_part_1 {
+            display: flex;
+
+        }
+
+        .ftr_fifth_nav_sub_details {
+            justify-self: center;
+
+        }
+
+        .fifth_nav_sub_detail_part_1 p {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 35px 30px 0px 0px;
+        }
+
+        .fifth_nav_sub_detail_part_1 p:hover {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .fifth_nav_sub_detail_part_2 p {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            text-align: center;
+            margin: 10px;
+        }
+
+        /* end fifth footer nav bar */
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+
+
+        <!-- first nav bar -->
+        <div class="nav">
+            <div class="amazon_logo"> </div>
+            <div class="location_logo"></div>
+            <div class="nav_location_content">
+                <p>Deliver to princea...</p>
+                <h1><b>Junagadh 362130</b></h1>
+            </div>
+            <div class="search_box">
+                <div class="left_contain_search">
+                    <select name="all" id="all">
+                        <option value="">All</option>
+                        <option value="">All Categories</option>
+                        <option value="">Alexa Skills</option>
+                        <option value="">Amazon Devices</option>
+                        <option value="">Amazon Fashion</option>
+                        <option value="">Amazon Fresh</option>
+                        <option value="">Amazon Pharmacy</option>
+                        <option value="">Appliances</option>
+                        <option value="">Apps & Games</option>
+                        <option value="">Audible audiobook</option>
+                        <option value="">Baby</option>
+                        <option value="">Beauty</option>
+                        <option value="">Books</option>
+                        <option value="">Car & Motorbikes</option>
+                        <option value="">Clothings & Accessories</option>
+                        <option value="">Collectibles</option>
+                        <option value="">Computer & Accessories</option>
+                        <option value="">Deals</option>
+                        <option value="">Electronics</option>
+                        <option value="">Furniture</option>
+                        <option value="">Garden & Outdoors</option>
+                        <option value="">Gift Cards</option>
+                        <option value="">Grocery & Gourmate Foods</option>
+                        <option value="">Health & Personal Care</option>
+                        <option value="">Home & Kitchen</option>
+                        <option value="">Industrial & Scientific</option>
+                        <option value="">Jewellery</option>
+                        <option value="">Kindle Store</option>
+                        <option value="">Luggage & Bags</option>
+                        <option value="">Luxury Beauty</option>
+                        <option value="">Movies & TV Shows</option>
+                        <option value="">MP3 Music</option>
+                        <option value="">Music</option>
+                        <option value="">Musical Instruments</option>
+                        <option value="">Office Products</option>
+                        <option value="">Pets Supplies</option>
+                        <option value="">Prime Video</option>
+                        <option value="">Shoes & Handbags</option>
+                        <option value="">Software</option>
+                        <option value="">Sports, Fitness & Outdoors</option>
+                        <option value="">Subscribe & Save</option>
+                        <option value="">Tools & Home Improvement</option>
+                        <option value="">Toys & Games</option>
+                        <option value="">Under ₹500</option>
+                        <option value="">Video Games</option>
+                        <option value="">Watches</option>
+                    </select>
+                </div>
+                <input type="text" class="search_items" placeholder="Search Amazon.in"></input>
+                <div class="search_logo"><i class="fa fa-search"></i></div>
+            </div>
+            <div class="Language">🌍EN▾</div>
+            <div class="mail_box">
+                Hello, princeasodariya@gmail.com<br>
+                <b>Account & Lists ▾</b>
+            </div>
+            <div class="return_order_box">
+                Return<br>
+                <b>& Orders</b>
+            </div>
+            <div class="shopping_icon">
+                <!-- <i class="fa-chisel fa-regular fa-cart-shopping"></i>  -->
+                <i class="fa fa-shopping-cart" style="font-size:48px;color:white"></i> <b>Cart</b>
+            </div>
+        </div>
+        <!-- --end first nav bar-- -->
+
+
+
+        <!-- second nav bar -->
+        <div class="second_nav_container">
+            <div class="nav2">
+                <p>≡ All</p>
+                <p>Fresh</p>
+                <p>Flights</p>
+                <p>MX Player</p>
+                <p>Sell</p>
+                <p>Buy Again</p>
+                <p>Gift Cards</p>
+                <p>Kindle eBooks</p>
+                <p>Amazon Pay</p>
+
+                <div class="end_content">
+                    Greate Indian festival<br>
+                    <b>Live now</b>
+                </div>
+            </div>
+        </div>
+        <!-- --end second nav bar-- -->
+
+
+        <!-- amazon freat indian festival image -->
+        <div class="amazon_festival_image">
+        </div>
+
+
+        <!-- first product content -->
+        <div class="product_card_container">
+
+            <div class="section a">
+                <div class="section_heading"><b>Deals You Might Like</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="vivo-x200-pro.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>7% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="iphone-cover.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>71% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="iphone-cover-plainblack.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>87% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="transperant-glass-mug.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>69% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+
+
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section b">
+
+                <div class="section_heading"><b>Deals inspired by your recent history</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="vivo-mobile-sec-b.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>8% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="vivo-second-mobile-sec-b.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>7% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="vivo-third-mobile-sec-b.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>7% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="oneplus-fourth-mobile-sec-b.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>12% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="section c">
+
+                <div class="section_heading"><b>4+ Star Deala</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="watch-sec-c.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>89% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="bag-sec-c.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>65% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="realme-gt7-sec-c.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>70% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="chelsea-sec-c.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>64% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section d">
+
+                <div class="section_heading"><b>Best Refrigerator Deals For You</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="samsung-refrigerator-sec-d.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>7% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="lg-refrigerator-sec-d.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>71% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="haier-refrigerator-sec-d.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>87% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="smart-refrigerator-sec-d.png">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>69% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section e">
+
+                <div class="section_heading"><b>Best New Smart Phone Deals</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="s24-mobile-sec-e.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>7% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="s25-mobile-sec-e.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>71% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="iphone16-air-sec-e.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>87% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="iphone17-sec-e.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>69% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section f">
+
+                <div class="section_heading"><b>Budget Frienddly Deals </b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="realme-buds-sec-f.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>7% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="boat-headphone-sec-f.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>12% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="nothing-buds-sec-f.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>61% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="oneplus-buds-sec-f.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>9% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section g">
+
+                <div class="section_heading"><b>Smart Home Best Price Deals</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="tv-sec-g.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>20% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="ps5-sec-g.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>18% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="sofa-sec-g.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>47% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="speaker-sec-g.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>69% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section h">
+
+                <div class="section_heading"><b>Home & Kitchen Items For You</b></div>
+                <div class="sub_4_details">
+
+                    <div class="sub_3_product_details">
+                        <div class="product_image">
+                            <img src="home-products-sec-h.webp">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>20% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="home-decoration-sec-h.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>71% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>Limited Time Deal</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="home-decor-lights-sec-h.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>50% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="sub_3_product_details">
+
+                        <div class="product_image">
+                            <img src="household-plastic-items-sec-h.jpg">
+                        </div>
+
+                        <div class="product_discount">
+                            <p>69% off</p>
+                        </div>
+
+                        <div class="product_timeline">
+                            <p>The Great Indian Festival</p>
+                        </div>
+                    </div>
+                    <div class="in-details_product">
+                        <a href="https://www.amazon.in/" target="_blank"> See details...</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- --first end-- -->
+
+
+
+
+        <!-- second procuct content -->
+        <div class="second_content_product_card_container">
+            <div class="second_content_section a">
+                <div class="second_content_section_heading"><b>Top deals with exchange | Up to ₹74,000 off</b></div>
+                <marquee class="marq" scrollamount="11">
+                    <div class="second_content_sub_4_details">
+
+                        <!-- 1st -->
+                        <div class="sub_8_product_details">
+                            <div class="secont_content_product_image">
+                                <img src="vivo-x200-pro.jpg">
+                            </div>
+
+                            <div class="second_content_card_things_connect">
+                                <div class="second_content_product_discount">
+                                    <p>7% off</p>
+                                </div>
+
+                                <div class="second-content_product_timeline">
+                                    <p>The Great Indian Festival</p>
+                                </div>
+
+                                <div class="price_of_product">
+                                    ₹37,000०० <strike>42,999.00</strike>
+                                </div>
+
+                                <div class="product_name">
+                                    <p>Vivo X200 Pro 5g</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 2nd -->
+                        <div class="sub_8_product_details">
+
+                            <div class="secont_content_product_image">
+                                <img src="iphone-cover.jpg">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>71% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>Limited Time Deal</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹499०० <strike>799.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>Iphone 14 Pro Max Back Transparent Cover</p>
+                            </div>
+                        </div>
+                        <!-- 3rd -->
+                        <div class="sub_8_product_details">
+
+                            <div class="secont_content_product_image">
+                                <img src="iphone-cover-plainblack.jpg">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>87% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>The Great Indian Festival</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹599०० <strike>899.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>Iphone 14 Pro Max Black Plain Back Cover</p>
+                            </div>
+                        </div>
+                        <!-- 4th -->
+                        <div class="sub_8_product_details">
+
+                            <div class="secont_content_product_image">
+                                <img src="transperant-glass-mug.webp">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>69% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>The Great Indian Festival</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹999०० <strike>1,299.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>Transparent Glass Mug</p>
+                            </div>
+
+                        </div>
+                        <!-- 5th -->
+                        <div class="sub_8_product_details">
+                            <div class="secont_content_product_image">
+                                <img src="bag-sec-c.jpg">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>7% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>The Great Indian Festival</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹2,999०० <strike>3,699.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>Water-Proof Bag With Smart Lock </p>
+                            </div>
+
+                        </div>
+
+                        <!-- 6th -->
+                        <div class="sub_8_product_details">
+                            <div class="secont_content_product_image">
+                                <img src="ps5-sec-g.jpg">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>7% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>The Great Indian Festival</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹42,999०० <strike>59,999.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>PS-5 Gaming Controlers</p>
+                            </div>
+
+                        </div>
+
+                        <!-- 7th -->
+                        <div class="sub_8_product_details">
+                            <div class="secont_content_product_image">
+                                <img src="watch-sec-c.jpg">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>7% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>The Great Indian Festival</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹2,999०० <strike>3,999.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>Prada Watch</p>
+                            </div>
+
+                        </div>
+
+                        <!-- 8th -->
+                        <div class="sub_8_product_details">
+                            <div class="secont_content_product_image">
+                                <img src="iphone17-sec-e.webp">
+                            </div>
+
+                            <div class="second_content_product_discount">
+                                <p>7% off</p>
+                            </div>
+
+                            <div class="second-content_product_timeline">
+                                <p>The Great Indian Festival</p>
+                            </div>
+
+                            <div class="price_of_product">
+                                ₹1,22,999०० <strike>1,32,999.00</strike>
+                            </div>
+
+                            <div class="product_name">
+                                <p>Iphone 17 Pro Max </p>
+                            </div>
+
+                        </div>
+
+                        <!-- <div class="in-details_product">
+                             See details...
+                        </div> -->
+
+                    </div>
+                </marquee>
+            </div>
+
+        </div>
+        <!-- --second end-- -->
+
+
+
+        <!-- Third product content -->
+        <div class="third_content_product_card_container">
+
+            <div class="third_content_section_heading"><b>Min.45% off | Bestsellers from Indian artisans</b></div>
+
+            <div class="third_content_section">
+                <div class="third_content_product_image">
+                    <img src="home-decor-items-1-third-content.jpg">
+                    <img src="home-decor-item-2-third-content.jpg">
+                    <img src="home-decor-item-3-third-content.webp">
+                    <img src="home-decor-item-4-third-content.webp">
+                    <img src="home-decor-item-5-third-content.webp">
+                    <img src="home-decor-item-6-third-content.avif">
+
+                </div>
+            </div>
+        </div>
+        <!-- --third end-- -->
+
+
+        <!-- fourth product content -->
+        <div class="fourth_content_product_card_container">
+
+            <div class="fourth_content_section a">
+                <div class="fourth_content_section_heading"><b>Up to 80% off | Amazon brands & more</b></div>
+                <div class="fourth_content_sub_4_details">
+
+                    <div class="fourth_content_sub_3_product_details">
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-kitchen-organizers-sec-a.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Starting ₹299 | Home essentials</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-kitchen-tools-sec-a.webp">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Min 50% off | Kitchen essentials</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-toys-sec-a.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Up to 60% off | Toys & Games</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-women-enticwear-sec-a.webp">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Min 50% off | Women Enticwear</p>
+                        </div>
+
+
+                    </div>
+                    <div class="fourth_content_in-details_product">
+                        See all offers
+                    </div>
+                </div>
+            </div>
+
+            <div class="fourth_content_section b">
+
+                <div class="fourth_content_section_heading"><b>Deals on accessories for your top smartphone...</b></div>
+                <div class="fourth_content_sub_4_details">
+
+                    <div class="fourth_content_sub_3_product_details">
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-apple-products-sec-b.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Apple | Up to 20% off</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-samsung-buds-sec-b.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Samsung | Up to 50% off</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-oneplus-bugs-sec-b.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Oneplus | Up to 50% off</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-xiaomi-powerbank-sec-b.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Xiaomi | Up to 70% off</p>
+                        </div>
+                    </div>
+                    <div class="fourth_content_in-details_product">
+                        See all offers
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="fourth_content_section c">
+
+                <div class="fourth_content_section_heading"><b>Up to 75% off | Collections from Small...</b></div>
+                <div class="fourth_content_sub_4_details">
+
+                    <div class="fourth_content_sub_3_product_details">
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-home-decor-sec-c.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Home Decor</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-kitchen-tools-sec-c.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Kitchen essentials</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-beauty-products-sec-c.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Beauty Products</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-furniture-sec-c.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Furniture</p>
+                        </div>
+                    </div>
+                    <div class="fourth_content_in-details_product">
+                        See all offers
+                    </div>
+                </div>
+            </div>
+
+            <div class="fourth_content_section d">
+
+                <div class="fourth_content_section_heading"><b>Up to 80% off | Treasures from Indian artisans</b></div>
+                <div class="fourth_content_sub_4_details">
+
+                    <div class="fourth_content_sub_3_product_details">
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-kitchen-essentials-sec-d.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Kitchen essentials & Mores</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-handcrafted-furniture-sec-d.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Handcrafted Furniture</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-womens-wear-sec-d.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Women's Wear</p>
+                        </div>
+                    </div>
+
+                    <div class="fourth_content_sub_3_product_details">
+
+                        <div class="fourth_content_product_image">
+                            <img src="fourth-content-toddler-toys-sec-d.jpg">
+                        </div>
+
+                        <div class="fourth_content_product_timeline">
+                            <p>Toddler Toys</p>
+                        </div>
+                    </div>
+                    <div class="fourth_content_in-details_product">
+                        See all offers
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- --fourth end-- -->
+
+
+
+        <!-- fifth procuct content -->
+        <div class="fifth_content_product_card_container">
+            <div class="fifth_content_section_heading">
+                <p><b>Up to 40% off | Best Deals on flagship smartphones</b></p>
+            </div>
+
+            <div class="fifth_content_section">
+                <div class="fifth_content_bg_circle a">
+                    <img src="fifth-content-iphone15-sec-a.jpg">
+                </div>
+                <div class="fifth_content_bg_circle b">
+                    <img src="fifth-content-oneplus13r-sec-a.jpg">
+                </div>
+                <div class="fifth_content_bg_circle c">
+                    <img src="fifth-content-s24ultra-sec-a.jpg">
+                </div>
+                <div class="fifth_content_bg_circle d">
+                    <img src="fifth-content-iphone17-sec-a.jpg">
+                </div>
+                <div class="fifth_content_bg_circle e">
+                    <img src="fifth-content-xiaomi14civi-sec-a.jpg">
+                </div>
+                <div class="fifth_content_bg_circle f">
+                    <img src="fifth-content-nothing-phone1-sec-a.jpg">
+                </div>
+            </div>
+
+            <div class="fifth_content_product_name_footer">
+                <p>Iphone 15</p>
+                <p>Oneplus 13R</p>
+                <p>Galaxy S24 Ultra</p>
+                <p>Iphone 17</p>
+                <p>Xiaomi 14 CIVI </p>
+                <p>Nothing 5g</p>
+            </div>
+        </div>
+        <!-- --fifth end-- -->
+
+
+        <!-- sixth product content -->
+        <div class="sixth_content_product_card_container">
+            <div class="sixth_content_image">
+                <img src="sixth-content-big-second-image.png"></img>
+            </div>
+        </div>
+        <!-- --sixth end-- -->
+
+
+        <!-- seventh product content -->
+        <div class="seventh_content_product_card_container">
+
+            <div class="seventh_content_section_heading"><b>Up to 70% off | Bestselling kitchen products from Amazon
+                    Launchpad</b></div>
+
+            <div class="seventh_content_section">
+                <div class="seventh_content_product_image">
+                    <img src="seventh-content-kitchen-tools-bowl-image.png">
+                    <img src="seventh-content-kitchen-tools-smart-robot-image.png">
+                    <img src="seventh-content-kitchen-tools-gadgets-image.png">
+                    <img src="seventh-content-kitchen-tools-cutting-board-image.png">
+                    <img src="seventh-content-kitchen-tools-image.png">
+                    <img src="seventh-content-kitchen-tools-mixer-image.png">
+                    <img src="seventh-content-aquaminder-smart-bottle-image.png">
+                    <!-- <img src="seventh-content-kitchen-tools-pan-image.png"> -->
+                </div>
+            </div>
+        </div>
+        <!-- --seventh end-- -->
+
+
+
+        <!-- eight product content -->
+        <div class="eight_content_product_card_container">
+
+            <div class="eight_content_section_heading"><b>Up to 65% off | Deals on Smart TVs</b></div>
+
+            <div class="eight_content_section">
+                <div class="eight_content_product_image">
+                    <img src="eight-content-smart-tv-1.png">
+                    <img src="eight-content-smart-tv-redmi-2.png">
+                    <img src="eight-content-smart-tv-3.png">
+                    <img src="eight-content-smart-tv-redmi-4.png">
+                    <img src="eight-content-smart-tv-redmi-5.png">
+                </div>
+            </div>
+        </div>
+        <!-- --eight end-- -->
+
+
+
+
+        <!-- nine product content -->
+        <div class="nine_content_product_card_container">
+            <div class="nine_content_sub_details">
+
+                <div class="nine_content_right_logo">
+                    <img src="nine-content-samsung-logo-image.jpg"></img>
+                </div>
+
+                <div class="nine_content_middle_image">
+                    <img src="nine-content-samsung-zfold6-mobile-image.jpg">
+                </div>
+
+                <div class="nine_content_left_part">
+
+                    <div class="nine_product_name">Samsung Galaxy Z Fold6 5G Smartphone with Galaxy...</div>
+
+                    <span class="fa fa-star checked"></span>
+                    <span class="fa fa-star checked"></span>
+                    <span class="fa fa-star checked"></span>
+                    <span class="fa fa-star checked"></span>
+                    <span class="fa fa-star"><a>172</a></span>
+
+                    <div class="nine_content_connect_tag_text">
+                        <div class="nine_product_discount_tag">
+                            <p>37% off</p>
+                        </div>
+                        <h3>The Great Indian Festival</h3>
+                    </div>
+
+                    <div class="nine_content_price_product">
+                        <h3>₹<h1>1,03,999</h1>००</h3> <strike>₹1,64,999.00</strike>
+
+                        <img src="nine-content-prime-logo-image.jpg">
+                    </div>
+
+                    <div class="nine_content_shopping_button">
+                        <p>Shop now</p>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+        <!-- --nine end-- -->
+
+
+
+        <!-- tenth product content -->
+        <div class="tenth_content_product_card_container">
+
+            <div class="tenth_product_content_heading">
+                <p><b>Watch, Chat & Shop LIVE</b></p>
+            </div>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/FUjFdYW-tLU?si=-wtFj0zpyVtFwrdh"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <!-- --tenth end-- -->
+
+
+
+        <!-- eleventh product content -->
+        <div class="eleventh_content_product_card_container">
+
+            <div class="eleventh_content_section_heading">
+                <b>Your browsing history</b>
+                <p>View or Update your browsing history</p>
+            </div>
+
+            <div class="eleventh_content_section">
+
+                <div class="eleventh_content_product_image">
+                    <img src="s25-mobile-sec-e.webp">
+                    <img src="iphone-cover.jpg">
+                    <img src="chelsea-sec-c.jpg">
+                    <img src="iphone17-sec-e.webp">
+                    <img src="samsung-refrigerator-sec-d.jpg">
+                    <img src="iphone16-air-sec-e.webp">
+                    <img src="vivo-x200-pro.jpg">
+                    <img src="bag-sec-c.jpg">
+                </div>
+
+            </div>
+        </div>
+        <!-- --eleventh end-- -->
+
+
+
+        <!-- first footer nav bar -->
+        <div class="ftr_first_nav_container">
+            <p>Back to top</p>
+        </div>
+        <!-- --first footer nav bar end-- -->
+
+
+
+
+        <!-- second footer nav bar -->
+        <div class="ftr_second_nav_container">
+
+            <div class="ftr_second_nav_section 1">
+                <h1>Get to Know Us</h1>
+                <p>About Amazon</p>
+                <p>Careers</p>
+                <p>Press Releases</p>
+                <p>Amazon Science</p>
+            </div>
+
+            <div class="ftr_second_nav_section 2">
+                <h1>Connect with Us</h1>
+                <p>Facebook</p>
+                <p>Twitter</p>
+                <p>Instagram</p>
+            </div>
+
+            <div class="ftr_second_nav_section 3">
+                <h1>Make Money with Us</h1>
+                <p>Sell on Amazon</p>
+                <p>Sell under Amazon Accelerator</p>
+                <p>Protect and Build Your Brand</p>
+                <p>Amazon Global Selling</p>
+                <p>Supply to Amazon</p>
+                <p>Become an Affiliate</p>
+                <p>Fulfilment by Amazon</p>
+                <p>Advertise Your Products</p>
+                <p>Amazon Pay on Merchants</p>
+            </div>
+
+            <div class="ftr_second_nav_section 4">
+                <h1>Let Us Help You</h1>
+                <p>Returns Centre</p>
+                <p>Recalls And Product Safety Alerts</p>
+                <p>100% Purchase Protection</p>
+                <p>Amazon App Download</p>
+                <p>Help</p>
+            </div>
+
+        </div>
+        <!-- end second footer nav bar -->
+
+
+
+
+        <!-- third footer nav bar -->
+        <div class="ftr_third_nav_container">
+            <div class="ftr_third_nav_sub_details">
+                <img src="amazon-second-logo.png">
+                <div class="ftr_third_nav_language">
+                    <p>🌍 English</p>
+                </div>
+                <div class="ftr_third_nav_country">
+                    <p>🏳‍🌈 India</p>
+                </div>
+            </div>
+        </div>
+        <!-- end third footer nav bar -->
+
+
+
+        <!-- fourth footer nav bar -->
+        <div class="ftr_fourth_nav_container">
+            <!-- first -->
+            <div class="ftr_fourth_nav_sub_details_first">
+                <div class="sub_detail_part_1">
+                    <h3>AbeBooks</h3>
+                    <p>Books,art & Collectibles</p>
+                </div>
+
+                <div class="sub_detail_part_1">
+                    <h3>Amazon Web Services</h3>
+                    <p>Scalable Cloud Computing Services</p>
+                </div>
+
+                <div class="sub_detail_part_1">
+                    <h3>Audible</h3>
+                    <p>Download Audio Books</p>
+                </div>
+
+                <div class="sub_detail_part_1">
+                    <h3>IMDB</h3>
+                    <p>Movies,TV & Celebrities</p>
+                </div>
+            </div>
+
+
+            <!-- second -->
+            <div class="ftr_fourth_nav_sub_details_second">
+                <div class="sub_detail_part_2">
+                    <h3>Shopbop</h3>
+                    <p>Designer Fashion Brands</p>
+                </div>
+
+                <div class="sub_detail_part_2">
+                    <h3>Amazon Business</h3>
+                    <p>Everything For Your Business</p>
+                </div>
+
+                <div class="sub_detail_part_2">
+                    <h3>Prome Now</h3>
+                    <p>2-Hour Delivery On Everyday Items</p>
+                </div>
+
+                <div class="sub_detail_part_2">
+                    <h3>Amazon Prime Music</h3>
+                    <p>100 Million Songs, ad-free Over 15 Million Podcast episodes</p>
+                </div>
+
+
+            </div>
+        </div>
+        <!-- End fourth footer nav bar -->
+
+
+
+
+        <!-- fifth footer nav bar -->
+        <div class="ftr_fifth_nav_container">
+
+            <div class="ftr_fifth_nav_sub_details">
+                <div class="fifth_nav_sub_detail_part_1">
+                    <p>Condition of Use & Sale</p>
+                    <p>Privacy Notice</p>
+                    <p>Interest-Based Ads</p>
+                </div>
+
+                <div class="fifth_nav_sub_detail_part_2">
+                    <p>© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+                </div>
+            </div>
+
+        </div>
+        <!-- end fifth footer nav bar -->
+
+
+
+    </div>
+</body>
+
+</html>

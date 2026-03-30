@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background-color:antiquewhite;
+        }
+        .fifth_content_product_card_container {
+            height: 240px;
+            /* border: 1px solid black; */
+            background-color: white;
+            border-radius: 20px;
+            /* box-sizing: content-box; */
+        }
+
+        .fifth_content_section_heading {
+            height: 50px;
+            /* background-color: antiquewhite; */
+            margin: 10px 10px 0px 10px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+        }
+
+        .fifth_content_section_heading p{
+            margin: 0px;
+            padding: 15px;
+        }
+
+        .fifth_content_section {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            grid-template-rows: auto;
+            justify-content: space-around;
+            /* z-index: 0; */
+        }
+
+        .fifth_content_bg_circle {
+            height: 150px;
+            width: 150px;
+            margin: 10px;
+            border-radius: 50%;
+            background-color: rgba(67, 67, 209, 0.932);
+            z-index: 0;
+            position: relative;
+        }
+
+        .fifth_content_bg_circle img {
+            height: 90px;
+            width: auto;
+            margin: 25px 0px 0px 40px;
+        }
+
+        .fifth_content_product_name_footer {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+            grid-template-rows: auto;
+            justify-content: space-around;
+            height: 50px;
+            width: 97%;
+            background-color: white;
+            margin: -40px 10px 10px 10px;
+            z-index: 1;
+            position: absolute;
+        }
+
+        .fifth_content_product_name_footer p{
+            margin: 0px;
+            padding: 10px;
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fifth_content_product_card_container">
+        <div class="fifth_content_section_heading">
+            <p><b>Up to 40% off | Best Deals on flagship smartphones</b></p>
+        </div>
+
+        <div class="fifth_content_section">
+            <div class="fifth_content_bg_circle a">
+                <img src="fifth-content-iphone15-sec-a.jpg">
+            </div>
+            <div class="fifth_content_bg_circle b">
+                <img src="fifth-content-oneplus13r-sec-a.jpg">
+            </div>
+            <div class="fifth_content_bg_circle c">
+                <img src="fifth-content-s24ultra-sec-a.jpg">
+            </div>
+            <div class="fifth_content_bg_circle d">
+                <img src="fifth-content-iphone17-sec-a.jpg">
+            </div>
+            <div class="fifth_content_bg_circle e">
+                <img src="fifth-content-xiaomi14civi-sec-a.jpg">
+            </div>
+            <div class="fifth_content_bg_circle f">
+                <img src="fifth-content-nothing-phone1-sec-a.jpg">
+            </div>
+        </div>
+
+        <div class="fifth_content_product_name_footer">
+            <p>Iphone 15</p>
+            <p>Oneplus 13R</p>
+            <p>Galaxy S24 Ultra</p>
+            <p>Iphone 17</p>
+            <p>Xiaomi 14 CIVI </p>
+            <p>Nothing 5g</p>
+        </div>
+    </div>
+</body>
+
+</html>

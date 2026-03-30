@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .product_card_container {
+            /* height: 1000px; */
+            /* width: 1000px; */
+            /* border: 1px solid black; */
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 10px;
+            background-color: rgb(149, 255, 255);
+
+        }
+
+        .section {
+            padding: 10px;
+            background-color: rgb(231, 224, 202);
+            height: 420px;
+            width: 280px;
+        }
+
+        .section_heading {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px 0px 0px 10px;
+        }
+
+        .sub_4_details {
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-template-rows: auto auto;
+            flex-wrap: wrap;
+            margin: 10px;
+            /* flex-direction: row; */
+
+        }
+
+        .sub_3_product_details {
+            /* height: 70px; */
+            /* width: 50px; */
+            /* height: 100%; */
+            /* flex-wrap: wrap; */
+        }
+
+        .product_image img {
+            height: 90px;
+            width: 70px;
+            margin: 10px;
+        }
+
+        .product_discount p {
+            height: 20px;
+            width: 50px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            font-size: 13px;
+            margin: 0px;
+            margin-left: 10px;
+        }
+
+        .product_timeline p {
+            margin: 10px 0px 0px 10px;
+            font-size: 11px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: red;
+        }
+
+        .in-details_product {
+            color: blue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            justify-self: flex-start;
+            align-content: flex-end;
+            margin: 10px;
+            text-decoration: underline;
+        }
+
+        .in-details_product:hover {
+            color: red;
+            cursor: pointer;
+            transition-duration: 1s;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="product_card_container">
+
+        <div class="section a">
+            <div class="section_heading"><b>Deals You Might Like</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="vivo-x200-pro.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>7% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="iphone-cover.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>71% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="iphone-cover-plainblack.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>87% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="transperant-glass-mug.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>69% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+
+
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+        <div class="section b">
+
+            <div class="section_heading"><b>Deals inspired by your recent history</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="vivo-mobile-sec-b.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>8% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="vivo-second-mobile-sec-b.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>7% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="vivo-third-mobile-sec-b.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>7% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="oneplus-fourth-mobile-sec-b.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>12% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+
+        </div>
+
+        <div class="section c">
+
+            <div class="section_heading"><b>4+ Star Deala</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="watch-sec-c.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>89% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="bag-sec-c.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>65% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="realme-gt7-sec-c.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>70% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="chelsea-sec-c.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>64% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+        <div class="section d">
+
+            <div class="section_heading"><b>Best Refrigerator Deals For You</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="samsung-refrigerator-sec-d.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>7% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="lg-refrigerator-sec-d.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>71% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="haier-refrigerator-sec-d.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>87% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="smart-refrigerator-sec-d.png">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>69% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+        <div class="section e">
+
+            <div class="section_heading"><b>Best New Smart Phone Deals</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="s24-mobile-sec-e.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>7% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="s25-mobile-sec-e.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>71% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="iphone16-air-sec-e.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>87% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="iphone17-sec-e.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>69% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+        <div class="section f">
+
+            <div class="section_heading"><b>Budget Frienddly Deals </b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="realme-buds-sec-f.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>7% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="boat-headphone-sec-f.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>12% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="nothing-buds-sec-f.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>61% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="oneplus-buds-sec-f.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>9% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+        <div class="section g">
+
+            <div class="section_heading"><b>Smart Home Best Price Deals</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="tv-sec-g.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>20% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="ps5-sec-g.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>18% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="sofa-sec-g.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>47% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="speaker-sec-g.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>69% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+        <div class="section h">
+
+            <div class="section_heading"><b>Home & Kitchen Items For You</b></div>
+            <div class="sub_4_details">
+
+                <div class="sub_3_product_details">
+                    <div class="product_image">
+                        <img src="home-products-sec-h.webp">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>20% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="home-decoration-sec-h.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>71% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>Limited Time Deal</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="home-decor-lights-sec-h.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>50% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+
+                <div class="sub_3_product_details">
+
+                    <div class="product_image">
+                        <img src="household-plastic-items-sec-h.jpg">
+                    </div>
+
+                    <div class="product_discount">
+                        <p>69% off</p>
+                    </div>
+
+                    <div class="product_timeline">
+                        <p>The Great Indian Festival</p>
+                    </div>
+                </div>
+                <div class="in-details_product">
+                    See details...
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</body>
+
+</html>
